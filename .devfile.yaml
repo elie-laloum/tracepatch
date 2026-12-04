@@ -1,0 +1,9 @@
+# GitLab Workspaces : environnement de dev en un clic (éditeur web, SSH, Duo).
+# Généré par infrastructure/devfiles (scripts/gen-devfile.py) ; images et variantes : voir son README.
+schemaVersion: 2.2.0
+components:
+  - name: tracepatch
+    attributes:
+      gl/inject-editor: true
+    container:
+      image: registry.gitlab.elielaloum.com/infrastructure/devfiles/node:latest
